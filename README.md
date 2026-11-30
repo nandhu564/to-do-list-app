@@ -1,5 +1,6 @@
 # To-Do List App
-
+**Maintained by :Nandhushree Chandru**
+**GitHub:@nandhu564**
 A simple web app to add and manage daily tasks.
 
 ## Features
